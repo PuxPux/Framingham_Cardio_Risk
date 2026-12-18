@@ -11,3 +11,5 @@ End-to-end clinical ML pipeline and containerized REST API predicting 10-year Co
 ```bash
 docker build -t framingham-api .
 docker run -p 8000:8000 framingham-api
+```
+Then open `http://127.0.0.1:8000/docs` to test `POST /predict`.
